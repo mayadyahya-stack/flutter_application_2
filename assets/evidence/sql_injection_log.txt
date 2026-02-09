@@ -1,0 +1,5 @@
+[2024-01-28 11:30:00] GET /login?user=admin' OR '1'='1
+[2024-01-28 11:30:05] استعلام SQL: SELECT * FROM users WHERE username='admin' OR '1'='1'
+[2024-01-28 11:30:10] GET /search?q=test' UNION SELECT * FROM passwords--
+[2024-01-28 11:30:15] استعلام SQL: SELECT * FROM products WHERE name='test' UNION SELECT * FROM passwords--
+[2024-01-28 11:30:20] GET /admin?id=1; DROP TABLE users;--
